@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>M&B Suporte Técnico</title>
+  <meta name="description" content="M&B Suporte Técnico — manutenção, formatação, instalação de sistemas e muito mais." />
+
+  <!-- Link CSS -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Favicons (opcional) -->
+  <meta name="theme-color" content="#00112C" />
+</head>
+<body>
+  <!-- HEADER UNIFICADO -->
+  <header class="site-header topo">
+    <div class="container header-inner container-header">
+      <a class="brand" href="#home" aria-label="M&B Suporte Técnico">
+        <!-- logo em arquivo PNG - coloque img/M&B.png na pasta img/ -->
+        <img src="img/M&B.png" alt="M&B Suporte Técnico" class="logo" />
+
+        <div class="brand-text" aria-hidden="true">
+          <strong>M&B</strong>
+          <span>Suporte Técnico</span>
+        </div>
+      </a>
+
+      <nav class="nav menu" aria-label="Navegação principal">
+        <a href="#servicos">Serviços</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+      <div class="cta">
+        <!-- número usado: +55 88 9265-6779 -->
+        <a class="btn btn-wa" href="https://wa.me/558892656779" target="_blank" rel="noopener">WhatsApp</a>
+        <button id="menuToggle" class="hamburger" aria-label="Abrir menu" aria-expanded="false">&#9776;</button>
+      </div>
+    </div>
+
+    <!-- Mobile menu (hidden by default) -->
+    <div id="mobileMenu" class="mobile-menu" aria-hidden="true">  
+    <div class="mobile-socials">
+    </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main id="home">
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <h1>Suporte técnico profissional<br /><span>Rápido, Confiável e Próximo de você.</span></h1>
+          <p>Trabalhamos com Manutenção, formatação, instalação de sistemas e muito mais — com o atendimento ideal para seu computador ou notebook.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://wa.me/558892656779" target="_blank" rel="noopener">Fale pelo WhatsApp</a>
+            <a class="btn btn-ghost" href="#servicos">Nossos serviços</a>
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <!-- Decorative illustration / image -->
+          <svg width="360" height="220" viewBox="0 0 360 220" fill="none" role="img" aria-hidden="true">
+            <rect width="360" height="220" rx="16" fill="#00112C"/>
+            <g transform="translate(20,20)">
+              <rect x="8" y="8" width="160" height="120" rx="8" fill="#07203a" />
+              <rect x="190" y="18" width="120" height="84" rx="8" fill="#07203a" />
+              <circle cx="80" cy="68" r="18" fill="#FF6A00"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="servicos" class="services">
+      <div class="container">
+        <h2 class="section-title">Serviços</h2>
+        <p class="section-sub">Principais serviços oferecidos. Clique em "Saiba Mais" para ver detalhes.</p>
+
+        <div class="cards-grid" id="cardsGrid">
+          <!-- Card: Manutenção -->
+          <article class="service-card" data-service="manutencao">
+            <div class="card-head">
+              <div class="card-icon" aria-hidden="true">
+                <svg width="44" height="44" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M21 12.3A8.6 8.6 0 1 1 11.7 3" stroke="#FF6A00" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M14.5 10.5l5 5" stroke="#FF6A00" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <div class="card-title">
+                <h3>Manutenção e Limpeza</h3>
+                <p class="card-meta">Limpeza interna, otimização e prevenção.</p>
+              </div>
+            </div>
+
+            <div class="card-body">
+              <p class="short">Limpeza física e lógica do equipamento, remoção de poeira, otimização de inicialização.</p>
+              <button class="btn btn-link expand-btn" aria-expanded="false">Saiba Mais</button>
+
+              <div class="card-more" hidden>
+                <h4>O que fazemos</h4>
+                <ul>
+                  <li>Limpeza interna (remoção de poeira)</li>
+                  <li>Verificação de ventoinhas e dissipadores</li>
+                  <li>Otimização de inicialização do sistema</li>
+                  <li>Pequenos reparos e ajustes físicos</li>
+                </ul>
+                <p><strong>Tempo estimado:</strong> 1–2 horas (dependendo do caso).</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card: Formatação -->
+          <article class="service-card" data-service="formatacao">
+            <div class="card-head">
+              <div class="card-icon" aria-hidden="true">
+                <svg width="44" height="44" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <rect x="3" y="3" width="18" height="18" rx="2" stroke="#FF6A00" stroke-width="1.6" />
+                  <path d="M8 7h8" stroke="#FF6A00" stroke-width="1.6" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <div class="card-title">
+                <h3>Formatação</h3>
+                <p class="card-meta">Formatação completa com backup e reinstalação limpa.</p>
+              </div>
+            </div>
+
+            <div class="card-body">
+              <p class="short">Formatação com backup opcional, instalação de drivers e otimização do sistema.</p>
+              <button class="btn btn-link expand-btn" aria-expanded="false">Saiba Mais</button>
+
+              <div class="card-more" hidden>
+                <h4>Inclui</h4>
+                <ul>
+                  <li>Backup opcional dos dados (quando solicitado)</li>
+                  <li>Instalação do sistema operacional</li>
+                  <li>Instalação de drivers e atualizações essenciais</li>
+                  <li>Verificação final de estabilidade</li>
+                </ul>
+                <p><strong>Tempo estimado:</strong> 1–3 horas (depende da quantidade de dados e software).</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card: Office -->
+          <article class="service-card" data-service="office">
+            <div class="card-head">
+              <div class="card-icon" aria-hidden="true">
+                <svg width="44" height="44" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M3 4h18v4H3z" stroke="#FF6A00" stroke-width="1.6"/>
+                  <path d="M3 10h18v10H3z" stroke="#FF6A00" stroke-width="1.6"/>
+                </svg>
+              </div>
+              <div class="card-title">
+                <h3>Instalação do Office</h3>
+                <p class="card-meta">Configuração e ativação do pacote Office.</p>
+              </div>
+            </div>
+
+            <div class="card-body">
+              <p class="short">Instalação, configuração de conta e ativação do Office (licença do cliente).</p>
+              <button class="btn btn-link expand-btn" aria-expanded="false">Saiba Mais</button>
+
+              <div class="card-more" hidden>
+                <h4>Detalhes</h4>
+                <ul>
+                  <li>Instalação do Office 365 / Microsoft 365</li>
+                  <li>Ativação com conta ou chave (fornecida pelo cliente)</li>
+                  <li>Configuração de atualizações automáticas</li>
+                </ul>
+                <p><strong>Tempo estimado:</strong> 15–40 minutos.</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card: Sistemas -->
+          <article class="service-card" data-service="so">
+            <div class="card-head">
+              <div class="card-icon" aria-hidden="true">
+                <svg width="44" height="44" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M4 6h16v12H4z" stroke="#FF6A00" stroke-width="1.6"/>
+                  <path d="M8 6v12" stroke="#FF6A00" stroke-width="1.6"/>
+                </svg>
+              </div>
+              <div class="card-title">
+                <h3>Instalação de Sistemas</h3>
+                <p class="card-meta">Windows, Linux e outras distribuições.</p>
+              </div>
+            </div>
+
+            <div class="card-body">
+              <p class="short">Instalação limpa, particionamento, dual-boot e suporte pós-instalação.</p>
+              <button class="btn btn-link expand-btn" aria-expanded="false">Saiba Mais</button>
+
+              <div class="card-more" hidden>
+                <h4>Serviços</h4>
+                <ul>
+                  <li>Instalação e configuração do Windows (10/11)</li>
+                  <li>Instalação de distribuições Linux (Ubuntu, Mint, Fedora)</li>
+                  <li>Suporte para dual-boot e migração de dados</li>
+                </ul>
+                <p><strong>Tempo estimado:</strong> 30 minutos a 2 horas.</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card: Drivers -->
+          <article class="service-card" data-service="drivers">
+            <div class="card-head">
+              <div class="card-icon" aria-hidden="true">
+                <svg width="44" height="44" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M3 12h6" stroke="#FF6A00" stroke-width="1.6"/><path d="M15 12h6" stroke="#FF6A00" stroke-width="1.6"/>
+                  <path d="M12 3v6" stroke="#FF6A00" stroke-width="1.6"/><path d="M12 15v6" stroke="#FF6A00" stroke-width="1.6"/>
+                </svg>
+              </div>
+              <div class="card-title">
+                <h3>Instalação de Drivers</h3>
+                <p class="card-meta">Drivers atualizados e compatíveis para melhor desempenho.</p>
+              </div>
+            </div>
+
+            <div class="card-body">
+              <p class="short">Localizamos e instalamos drivers corretos para hardware e periféricos.</p>
+              <button class="btn btn-link expand-btn" aria-expanded="false">Saiba Mais</button>
+
+              <div class="card-more" hidden>
+                <h4>Inclui</h4>
+                <ul>
+                  <li>Detecção e instalação de drivers oficiais</li>
+                  <li>Atualização de firmwares quando aplicável</li>
+                  <li>Solucionamos conflitos e problemas de compatibilidade</li>
+                </ul>
+                <p><strong>Tempo estimado:</strong> 20–60 minutos.</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card: Outros -->
+          <article class="service-card card-more-compact" data-service="outros">
+            <div class="card-head">
+              <div class="card-icon" aria-hidden="true">
+                <svg width="44" height="44" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <circle cx="12" cy="12" r="9" stroke="#FF6A00" stroke-width="1.6"/>
+                </svg>
+              </div>
+              <div class="card-title">
+                <h3>Outros Serviços</h3>
+                <p class="card-meta">Limpeza de armazenamento, verificação de segurança, reparos.</p>
+              </div>
+            </div>
+
+            <div class="card-body">
+              <p class="short">Lista completa disponível ao solicitar orçamento.</p>
+              <button class="btn btn-link expand-btn" aria-expanded="false">Saiba Mais</button>
+
+              <div class="card-more" hidden>
+                <h4>Serviços complementares</h4>
+                <ul>
+                  <li>Limpeza de armazenamento (remover arquivos inúteis)</li>
+                  <li>Verificação de segurança e remoção de malwares</li>
+                  <li>Reparos, restauração de sistema e troca de componentes</li>
+                </ul>
+                <p><strong>Observação:</strong> Se desejar, disponibilizamos orçamento detalhado via WhatsApp.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="services-actions">
+          <a class="btn btn-outline" href="https://wa.me/558892656779" target="_blank" rel="noopener">Pedir Orçamento</a>
+          <a class="btn btn-outline" href="#contato">Contato</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="sobre" class="about">
+      <div class="container">
+        <h2 class="section-title">Sobre a M&B</h2>
+        <div class="about-grid">
+          <div>
+            <p><strong>M&B Suporte Técnico</strong> oferece serviços especializados em manutenção e suporte de computadores e notebooks. Com foco em qualidade e agilidade, nossa equipe resolve desde limpezas e formatações até troca de componentes e restauração de sistemas.</p>
+            <ul>
+              <li>Atendimento local e remoto</li>
+              <li>Profissionais qualificados</li>
+              <li>Atendimento rápido e transparente</li>
+            </ul>
+          </div>
+          <div class="about-cta">
+            <p>Tem um problema agora? Prefere falar direto pelo WhatsApp para agendar?</p>
+            <a class="btn btn-primary" href="https://wa.me/558892656779" target="_blank" rel="noopener">Abrir WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contato" class="contact">
+      <div class="container">
+        <h2 class="section-title">Contato</h2>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <h3>Atendimento</h3>
+            <p>Para agendamento e orçamentos, fale direto pelo WhatsApp:</p>
+            <a class="btn btn-primary" href="https://wa.me/558892656779" target="_blank" rel="noopener">WhatsApp</a>
+            <p class="muted">Ou envie email:</p>
+            <a class="link" href="mailto:mpinformatica220@gmail.com">mpinformatica220@gmail.com</a>
+          </div>
+
+          <div class="contact-card">
+            <h3>Redes</h3>
+            <p>Siga-nos nas redes sociais para promoções e dicas:</p>
+            <div class="socials">
+              <a class="social" href="https://www.instagram.com/_mb.informatica/?next=%2F" target="_blank" rel="noopener">Instagram</a>
+            </div>
+            <p class="muted">Endereço (opcional):</p>
+            <p>Boa Viagem — (adicione bairro / cidade)</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <svg width="40" height="40" viewBox="0 0 64 64" aria-hidden="true">
+          <rect width="64" height="64" rx="8" fill="#00112C"/>
+          <circle cx="32" cy="32" r="12" fill="#FF6A00"/>
+        </svg>
+        <div>
+          <strong>M&B Suporte Técnico</strong>
+          <small>Atendimento ágil e confiável</small>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <a href="https://wa.me/558892656779" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="https://www.instagram.com/_mb.informatica/?next=%2F" target="_blank" rel="noopener">Instagram</a>
+        <a href="mailto:mpinformatica220@gmail.com">Email</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <small>© <span id="year"></span> M&B Suporte Técnico. Todos os direitos reservados.</small>
+    </div>
+  </footer>
+
+  <!-- Script -->
+  <script src="script.js"></script>
+</body>
+</html>
